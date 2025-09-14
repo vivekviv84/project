@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "email": "rahul@3gmail.com",
+    "password": "$2b$10$.2TEy5CritL8dlrMNvBbH.RNkPti/bA3XMYwE8pS5wssZycO6tkMy",
+    "name": "rahul",
+    "createdAt": "2025-09-04T06:37:09.096Z"
+  },
+  {
+    "id": 2,
+    "email": "vivek@3gmail.com",
+    "password": "$2b$10$e0WGucWrPqR0Hl6aeSXnfOPsZMuPBlhJV/8FrICvFL9WDxJwuNwHa",
+    "name": "vivek",
+    "createdAt": "2025-09-04T06:38:03.334Z"
+  },
+  {
+    "id": 3,
+    "email": "testuser1858702047@example.com",
+    "password": "$2b$10$BaccI0EFFPLLXfjIF2uQquT/N/lOdPpUIVCOyUrmU13jAI7tYm18u",
+    "name": "Test User",
+    "createdAt": "2025-09-04T07:07:07.511Z"
+  },
+  {
+    "id": 4,
+    "email": "vivek@gmail.com",
+    "password": "$2b$10$qCOjH0NiwEalPL3wRIdtEOId4JW/WoT7EbGoqbBUTKMIVbQ6woHTC",
+    "name": "vivek",
+    "createdAt": "2025-09-13T07:17:08.651Z"
+  },
+  {
+    "id": 5,
+    "email": "rahul@gmail.com",
+    "password": "$2b$10$QydCn6M8bNYEQHT6.dQUGuDQr86SlIMTkV1ZNYZZoNHFbC3JpGhYi",
+    "name": "rahul",
+    "createdAt": "2025-09-13T07:18:26.461Z"
+  },
+  {
+    "id": 6,
+    "email": "prakati@gmail.com",
+    "password": "$2b$10$/TGzVjooJjF9FNLTJMgRCu56clCUbmvWUZi7i1fgXCZRKK3WjPbWy",
+    "name": "prakati",
+    "createdAt": "2025-09-13T20:45:52.031Z"
+  },
+  {
+    "id": 7,
+    "email": "sankalp@gmail.com",
+    "password": "$2b$10$6P2pAoL/Ugl0wN2icDiwVO/iyCzEzqQJQBJjif1hmEQ5Pu6otaOri",
+    "name": "sankalp",
+    "createdAt": "2025-09-13T20:49:39.522Z"
+  }
+]
